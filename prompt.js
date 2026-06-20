@@ -1,0 +1,1 @@
+export const menu = { title: "Gerador de QR Code para Produtos" };

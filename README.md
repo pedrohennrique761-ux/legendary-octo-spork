@@ -1,1 +1,1 @@
-# legendary-octo-spork
+# Gerador de QR Code para E-commerce
